@@ -1,7 +1,7 @@
 // Countdown Timer Configuration
 const COUNTDOWN_CONFIG = {
-  targetMonth: 1, // August (0-based)
-  targetDay: 1,
+  targetMonth: 0, // August (0-based)
+  targetDay: 24,
   updateInterval: 1000, // Update every second
   localStorageKey: 'countdownData',
 };
